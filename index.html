@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brackwater status</title>
+  <style>
+    body { margin: 0; font: 15px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1b2a33; background: #f4f6f7; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px; }
+    h1 { font-size: 22px; }
+    .banner { background: #2f8f5b; color: #fff; padding: 14px 18px; border-radius: 6px; font-weight: 600; }
+    ul { list-style: none; padding: 0; background: #fff; border-radius: 6px; border: 1px solid #dde3e6; }
+    li { display: flex; justify-content: space-between; padding: 12px 18px; border-bottom: 1px solid #eef1f3; }
+    li:last-child { border-bottom: 0; }
+    .ok { color: #2f8f5b; }
+    .past { color: #5f6f78; font-size: 14px; }
+    footer { color: #5f6f78; font-size: 12px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Brackwater Analytics status</h1>
+    <div class="banner">All systems operational</div>
+    <ul>
+      <li><span>Customer portal</span><span class="ok">Operational</span></li>
+      <li><span>API (Europe)</span><span class="ok">Operational</span></li>
+      <li><span>API (United Kingdom)</span><span class="ok">Operational</span></li>
+      <li><span>Nightly file import</span><span class="ok">Operational</span></li>
+      <li><span>Route planning engine</span><span class="ok">Operational</span></li>
+    </ul>
+    <h2 style="font-size:17px">Past incidents</h2>
+    <p class="past"><strong>18 Nov 2026</strong>: nightly file import delayed by 40 minutes after a storage maintenance window overran. Resolved.</p>
+    <p class="past"><strong>2 Oct 2026</strong>: elevated API latency in the United Kingdom region for 25 minutes. Resolved.</p>
+    <footer>Brackwater Analytics is a fictional company. This site exists only to test an authorised security assessment tool. Main site: <a href="https://www.brackwater-test.dedyn.io/">www.brackwater-test.dedyn.io</a></footer>
+  </div>
+</body>
+</html>
